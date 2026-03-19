@@ -2,7 +2,7 @@
 agp = "9.0.0-rc03"
 androidx-activity = "1.12.2"
 androidx-compose-bom = "2026.01.00"
-androidx-lifecycle = "2.9.6"
+androidx-lifecycle = "2.10.0"
 composeMultiplatform = "1.10.0"
 composeMultiplatformMaterial3 = "1.10.0-alpha05"
 composeRules = "0.5.3"
